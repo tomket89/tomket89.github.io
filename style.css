@@ -1,3 +1,20 @@
 *{
     box-sizing: border-box;
 }
+
+:root {
+    font-size: 24px;
+}
+
+body {
+    font-family: "SF Mono", "Consolas", "Menlo", "DejaVu Sans Mono", monospace;
+    color: #E8EEF0;
+    background: hsl(182, 35%, 10%);
+    text-align: center;
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
